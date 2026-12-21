@@ -1674,3 +1674,21 @@ append-only다. 앞 항목을 고치지 않는다.
   `index`
 - `canvas`의 "그룹 구성원이면 누구나 자유롭게 편집한다"를 받쳐 주는 원본이 없어 "자기
   것만 편집"으로 정정했다(05-28, 08-27 2차 UT, `C-202`, UX_1)
+
+## [2026-12-21] ingest | Figma 변경분·코멘트·디자인 가이드와 Android 1.4.1 동작 5건
+
+- 원본: `C-001-Empty` 동작 명세(11-21), Figma 변경분(2026-11-13 스냅숏 이후), Figma 코멘트의
+  결정 요약, Figma 디자인 가이드, Android 1.4.1에서 보이는 동작. 앞의 넷은 Figma MCP로 읽었다
+- **`conventions.md` §10의 "추가는 Deep Research 산출물에 한한다"와 맞지 않는다.** 2026-11-13과
+  같이 사용자 지시에 따른 추가다
+- **처음으로 앱을 원본으로 삼았다.** 사용자에게 보이는 동작만 적고 코드 구조는 넣지 않았다.
+  "나갔다"를 "정했다"로 읽지 않도록 소스 페이지에 쓰임을 못박았다
+- **코멘트는 요약만 옮겼다.** 실명과 잡담이 섞여 있어 원문을 두지 않았고 날짜와 역할만 남겼다.
+  오래된 답글은 다 읽지 않았다
+- 미결: 14건 해소, 8건 추가, 6건 갱신 → **미해결 117건, 해소 60건**
+- 새 상충 마커: 완료 토스트 셋([[toast]]), `C-001-Empty` 조건([[canvas]]), 최대 인원([[group]]),
+  버전 확인 실패([[parfait]]), 타임스탬프 색([[infinite-parfait]])
+- 하류 반영: `canvas`, `toast`, `group`, `account`, `text-topping`, `topping-placement-pipeline`,
+  `infinite-parfait`, `notice-board`, `screen-id-scheme`, `mvp-scope-limits`,
+  `first-upload-problem`, `product-origin`, `parfait`, `spec-version-history`, `overview`, `index`
+- **iOS는 확인하지 않았다.** 플랫폼마다 다를 수 있는 항목은 Android로 한정해 적었다
