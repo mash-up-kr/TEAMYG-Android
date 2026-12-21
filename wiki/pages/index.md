@@ -255,7 +255,7 @@ updated: 2026-12-21
 - [[infinite-parfait]] — `G-001`의 시각 구조. 지그재그 배치와 좌표, 크림·토핑·접시
 - [[toast]] — 화면을 가로지르는 알림 컴포넌트. 2초, 위로 스와이프, 나중 것이 위로
 - [[topping-placement-pipeline]] — 사진이 토핑이 되는 경로. 최초 배치와 추후 수정
-- [[push-notification]] — 앱 바깥의 OS 푸시 3종. 발송 조건, 권한 프라이밍, 딥링크
+- [[push-notification]] — 앱 바깥의 OS 푸시 6종. 발송 조건, 권한 프라이밍, 딥링크
 - [[screen-id-scheme]] — 화면 식별자 규약. 접미사 ID, 재번호, 빈 칸과 빈 열 읽는 법
 - [[mvp-scope-limits]] — MVP 범위 밖으로 민 것과 그 근거, 런칭 뒤 되돌린 것과 새로 민 것, 서버
   종료에 대비한 혼자 공간

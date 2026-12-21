@@ -1,105 +1,17 @@
 {
   "communities": {
     "0": [
-      "concepts_toast",
-      "concepts_toast_change_notice_conflict",
-      "concepts_toast_stacking",
-      "sources_src_c_202_topping_editor_check_rule_v0_1",
-      "sources_src_c_202_topping_editor_rule_v0_1",
-      "sources_src_figma_comment_decisions_2026_12_21_toast_y121",
-      "sources_src_g_001_무한파르페_간격_정책_v0_1_gap_policy_v01",
-      "sources_src_g_001_무한파르페_간격_정책_v0_1_stagger_2121",
-      "sources_src_g_001_무한파르페_간격_정책_v0_1_type_system_3",
-      "sources_src_g_001_무한파르페_간격_정책_v0_2_gap_policy_v02",
-      "sources_src_g_001_무한파르페_간격_정책_v0_2_type_system_6",
-      "sources_src_g_001_무한파르페_간격_정책_v0_2_zigzag_pattern",
-      "sources_src_g_001_무한파르페_간격_정책_v0_3_gap_policy_v03",
-      "sources_src_g_001_무한파르페_간격_정책_v0_3_inset_4",
-      "sources_src_g_001_무한파르페_간격_정책_v0_3_sort_tiebreak",
-      "sources_src_g_001_무한파르페_정책설계_design_policy_v01",
-      "sources_src_g_001_무한파르페_정책설계_sort_by_activity_vote",
-      "sources_src_g_001_무한파르페_정책설계_v0_2_design_policy_v02",
-      "sources_src_g_001_무한파르페_정책설계_v0_2_inset_28",
-      "sources_src_g_001_무한파르페_정책설계_v0_2_variant_seed_groupid",
-      "sources_src_g_001_토핑_정책_v0_1_overflow_clip_off",
-      "sources_src_g_001_토핑_정책_v0_1_topping_frame_180",
-      "sources_src_g_001_토핑_정책_v0_1_topping_policy_v01",
-      "sources_src_s_101_profile_nickname_color_v0_2",
-      "sources_src_s_101_프로필_닉네임_컬러_규칙_v0_1_color_rule_v01",
-      "sources_src_s_101_프로필_닉네임_컬러_규칙_v0_1_nametag_chip_12",
-      "sources_src_s_101_프로필_닉네임_컬러_규칙_v0_1_toast_color_mapping",
-      "sources_src_s_101_프로필_닉네임_컬러_규칙_v0_2_color_rule_v02",
-      "sources_src_s_101_프로필_닉네임_컬러_규칙_v0_2_type_fixed_policy",
-      "sources_src_s_101_프로필_닉네임_컬러_규칙_v0_3_color_rule_v03",
-      "sources_src_s_101_프로필_닉네임_컬러_규칙_v0_4_color_rule_v04",
-      "sources_src_s_101_프로필_닉네임_컬러_규칙_v0_4_default_state",
-      "sources_src_s_101_프로필_이미지_및_그룹칩_내_타임스탬프_컬러_규칙_v0_1_activity_definition",
-      "sources_src_s_101_프로필_이미지_및_그룹칩_내_타임스탬프_컬러_규칙_v0_1_separate_mapping",
-      "sources_src_s_101_프로필_이미지_및_그룹칩_내_타임스탬프_컬러_규칙_v0_1_timestamp_color_rule",
-      "sources_src_toast_common_policy",
-      "sources_src_toast_공통_정책_stack_order_rationale",
-      "sources_src_기능정의서_v2_spec_v2",
-      "sources_src_기능정의서_v3_spec_v3",
-      "sources_src_기능정의서_v4_spec_v4",
-      "sources_src_기능정의서_v5_no_profile_image",
-      "sources_src_기능정의서_v5_spec_v5"
-    ],
-    "1": [
-      "concepts_account",
-      "concepts_account_single_device_login",
-      "concepts_account_withdrawal_soft_delete",
-      "concepts_canvas_polling_sync",
-      "concepts_first_upload_problem_push_avoidance",
-      "concepts_group",
-      "concepts_group_invite_code_sharing",
-      "concepts_group_merged_canvas_rationale",
-      "concepts_group_report",
-      "concepts_group_topping_anonymization",
-      "concepts_notice_board",
-      "concepts_notice_board_new_chip",
-      "concepts_notice_board_no_push_rationale",
-      "concepts_push_notification",
-      "concepts_push_notification_batching",
-      "concepts_push_notification_retention_rationale",
-      "entities_parfait_brand_verb_rule",
-      "open_questions",
-      "sources_src_c_104_cutout_edit_policy_v0_1",
-      "sources_src_common_service_rules_2026_09_20",
-      "sources_src_csae_child_safety_2026_10_06",
-      "sources_src_figma_annotation_onboarding_login_a_00n",
-      "sources_src_figma_changes_2026_12_21_solo_group_welcome",
-      "sources_src_figma_comment_decisions_2026_12_21_invite_os_share",
-      "sources_src_figma_design_guide_2026_12_21_nametag_chip_default",
-      "sources_src_functional_spec_v7",
-      "sources_src_gineungjeonguiseo_v7",
-      "sources_src_gineungjeonguiseo_v8",
-      "sources_src_meeting_2026_08_27",
-      "sources_src_meeting_2026_09_21",
-      "sources_src_meeting_2026_09_29",
-      "sources_src_meeting_2026_11_03",
-      "sources_src_meeting_2026_11_10",
-      "sources_src_patch_note_versioning_guide_2026_10_29",
-      "sources_src_privacy_policy_2026_10_19",
-      "sources_src_push_in_app_control_policy_v0_3",
-      "sources_src_push_policy_v0_4",
-      "sources_src_s_106_notice_policy_v0_3",
-      "sources_src_terms_of_service_2026_10_19",
-      "synthesis_spec_version_history",
-      "synthesis_spec_version_history_text_limit_conflict"
-    ],
-    "2": [
       "concept_brand_verb_rule",
       "concept_infinite_parfait_removal_debate",
       "concept_new_chip_notice",
       "concept_screen_id_reuse_c104_c106",
-      "sources_src_c_001_empty_spec_v0_1",
       "sources_src_c_001_empty_spec_v0_1_copy",
-      "sources_src_c_001_empty_spec_v0_1_dummy_animation",
-      "sources_src_c_001_empty_spec_v0_1_empty_definition",
       "sources_src_figma_annotation_app_side_menu_s_00n",
+      "sources_src_figma_annotation_group_list_g_001",
       "sources_src_figma_annotation_group_side_menu_s_10n",
       "sources_src_figma_canvas_c_sy",
       "sources_src_figma_development_page",
+      "sources_src_g_001_empty_behavior_spec_v0_3",
       "sources_src_meeting_2026_07_16_doc",
       "sources_src_meeting_2026_08_13_doc",
       "sources_src_meeting_2026_08_27_doc",
@@ -125,41 +37,153 @@
       "sources_src_topping_center_align_angle_guide_snap_v0_1_doc",
       "sources_src_topping_stack_flow_improvement_2_2026_09_22_doc"
     ],
-    "3": [
-      "concepts_canvas_external_sharing",
-      "concepts_first_upload_problem",
-      "concepts_first_upload_problem_dummy_background",
-      "concepts_first_upload_problem_home_widget",
-      "concepts_group_twelve_member_limit",
-      "concepts_mvp_scope_limits",
+    "1": [
       "concepts_mvp_scope_limits_service_extension",
       "concepts_mvp_scope_limits_solo_space",
+      "concepts_notice_board",
       "concepts_product_origin",
-      "concepts_product_origin_single_player_mode",
+      "concepts_product_origin_single_player",
+      "concepts_push_notification",
+      "concepts_push_notification_batching",
+      "concepts_push_notification_settings",
       "concepts_target_users",
-      "concepts_target_users_closed_intimate_group",
       "concepts_target_users_feed_display_fatigue",
       "concepts_target_users_solo_group_ratio",
-      "entities_parfait",
       "entities_parfait_forced_update",
       "index",
+      "open_questions",
       "overview",
       "purpose",
-      "sources_src_app_release_behavior_v1_4_1",
-      "sources_src_app_release_behavior_v1_4_1_store_review_request",
-      "sources_src_c_001_empty_behavior_v0_1",
-      "sources_src_c_001_save_preview_policy_v0_2",
-      "sources_src_figma_changes_2026_12_21",
-      "sources_src_figma_comment_decisions_2026_12_21",
-      "sources_src_functional_spec_v8",
-      "sources_src_meeting_2026_05_24",
-      "sources_src_meeting_2026_10_06",
-      "sources_src_meeting_2026_10_20",
-      "sources_src_meeting_2026_11_17",
-      "sources_src_meeting_2026_11_24",
-      "synthesis_spec_version_history_gallery_window_lift"
+      "sources_src_2026_04_23",
+      "sources_src_2026_05_09",
+      "sources_src_2026_05_24",
+      "sources_src_2026_08_27",
+      "sources_src_2026_10_19",
+      "sources_src_2026_10_20",
+      "sources_src_2026_11_17",
+      "sources_src_2026_11_24",
+      "sources_src_figma_diff_2026_12_21",
+      "sources_src_patchnote_2026_10_29",
+      "sources_src_privacy_2026_10_19",
+      "sources_src_push_in_app_v0_3",
+      "sources_src_push_v0_1",
+      "sources_src_push_v0_4",
+      "sources_src_s_106_v0_3",
+      "sources_src_v1_4_1",
+      "synthesis_spec_version_history_vanishing"
+    ],
+    "2": [
+      "sources_src_g_001_무한파르페_간격_정책_v0_1_gap_policy_v01",
+      "sources_src_g_001_무한파르페_간격_정책_v0_1_stagger_2121",
+      "sources_src_g_001_무한파르페_간격_정책_v0_1_type_system_3",
+      "sources_src_g_001_무한파르페_간격_정책_v0_2_gap_policy_v02",
+      "sources_src_g_001_무한파르페_간격_정책_v0_2_type_system_6",
+      "sources_src_g_001_무한파르페_간격_정책_v0_2_zigzag_pattern",
+      "sources_src_g_001_무한파르페_간격_정책_v0_3_gap_policy_v03",
+      "sources_src_g_001_무한파르페_간격_정책_v0_3_inset_4",
+      "sources_src_g_001_무한파르페_간격_정책_v0_3_sort_tiebreak",
+      "sources_src_g_001_무한파르페_정책설계_design_policy_v01",
+      "sources_src_g_001_무한파르페_정책설계_sort_by_activity_vote",
+      "sources_src_g_001_무한파르페_정책설계_v0_2_design_policy_v02",
+      "sources_src_g_001_무한파르페_정책설계_v0_2_inset_28",
+      "sources_src_g_001_무한파르페_정책설계_v0_2_variant_seed_groupid",
+      "sources_src_g_001_토핑_정책_v0_1_overflow_clip_off",
+      "sources_src_g_001_토핑_정책_v0_1_topping_frame_180",
+      "sources_src_g_001_토핑_정책_v0_1_topping_policy_v01",
+      "sources_src_s_101_프로필_닉네임_컬러_규칙_v0_1_color_rule_v01",
+      "sources_src_s_101_프로필_닉네임_컬러_규칙_v0_1_nametag_chip_12",
+      "sources_src_s_101_프로필_닉네임_컬러_규칙_v0_1_toast_color_mapping",
+      "sources_src_s_101_프로필_닉네임_컬러_규칙_v0_2_color_rule_v02",
+      "sources_src_s_101_프로필_닉네임_컬러_규칙_v0_2_type_fixed_policy",
+      "sources_src_s_101_프로필_닉네임_컬러_규칙_v0_3_color_rule_v03",
+      "sources_src_s_101_프로필_닉네임_컬러_규칙_v0_4_color_rule_v04",
+      "sources_src_s_101_프로필_닉네임_컬러_규칙_v0_4_default_state",
+      "sources_src_s_101_프로필_이미지_및_그룹칩_내_타임스탬프_컬러_규칙_v0_1_activity_definition",
+      "sources_src_s_101_프로필_이미지_및_그룹칩_내_타임스탬프_컬러_규칙_v0_1_separate_mapping",
+      "sources_src_s_101_프로필_이미지_및_그룹칩_내_타임스탬프_컬러_규칙_v0_1_timestamp_color_rule",
+      "sources_src_기능정의서_v2_spec_v2",
+      "sources_src_기능정의서_v3_spec_v3",
+      "sources_src_기능정의서_v4_spec_v4",
+      "sources_src_기능정의서_v5_no_profile_image",
+      "sources_src_기능정의서_v5_spec_v5"
+    ],
+    "3": [
+      "concepts_canvas",
+      "concepts_canvas_background_change",
+      "concepts_canvas_lock_rationale",
+      "concepts_canvas_own_topping_only",
+      "concepts_canvas_polling",
+      "concepts_canvas_spotlight",
+      "concepts_push_notification_six_types",
+      "concepts_text_topping",
+      "concepts_text_topping_500_char_limit",
+      "concepts_text_topping_no_edit_after_upload",
+      "concepts_text_topping_text_object_storage",
+      "concepts_topping_placement_pipeline_c_105_arrange",
+      "entities_parfait_brand_verb",
+      "sources_src_2026_05_28",
+      "sources_src_2026_07_16",
+      "sources_src_c_001_v0_2",
+      "sources_src_c_001_v0_3",
+      "sources_src_c_106_v0_1",
+      "sources_src_c_201_calendar_behavior_v0_1",
+      "sources_src_c_202_v0_1",
+      "sources_src_common_2026_09_20",
+      "sources_src_figma_c_sy",
+      "sources_src_figma_changes_2026_12_21_save_screen_split",
+      "sources_src_figma_comment_decisions_2026_12_21_c_105_merge",
+      "sources_src_figma_comment_decisions_2026_12_21_no_share_success_toast",
+      "sources_src_figma_design_guide_2026_12_21_suit_typography",
+      "sources_src_photo_delete_v0_1",
+      "sources_src_photo_edit_v0_1",
+      "sources_src_snap_v0_1",
+      "sources_src_toast"
     ],
     "4": [
+      "concepts_mvp_scope_limits",
+      "concepts_mvp_scope_limits_tutorial_removal",
+      "concepts_screen_id_scheme",
+      "concepts_screen_id_scheme_analytics_key_rationale",
+      "concepts_screen_id_scheme_suffix_ids",
+      "concepts_screen_id_scheme_ux_1_renumbering",
+      "concepts_topping_placement_pipeline",
+      "concepts_topping_placement_pipeline_c_104",
+      "concepts_topping_placement_pipeline_cutout",
+      "concepts_topping_placement_pipeline_ux_1",
+      "entities_parfait",
+      "sources_src_2026_05_16",
+      "sources_src_2026_09_17",
+      "sources_src_2026_09_21",
+      "sources_src_2_2026_09_22",
+      "sources_src_a_001_v0_1",
+      "sources_src_bl_1_v0_1",
+      "sources_src_c_103_selected_v0_1",
+      "sources_src_c_104_v0_1",
+      "sources_src_gineungjeongeuiseo_v6",
+      "sources_src_v8"
+    ],
+    "5": [
+      "concepts_account",
+      "concepts_account_single_device_login",
+      "concepts_account_two_layer_nickname",
+      "concepts_account_withdrawal_soft_delete",
+      "concepts_group",
+      "concepts_group_invite_code_sharing",
+      "concepts_group_merged_canvas_rationale",
+      "concepts_group_report",
+      "concepts_group_topping_anonymization",
+      "concepts_group_twelve_member_limit",
+      "concepts_target_users_closed_intimate_group",
+      "sources_src_csae_child_safety_2026_10_06",
+      "sources_src_figma_annotation_onboarding_login_a_00n",
+      "sources_src_figma_changes_2026_12_21_solo_group_welcome",
+      "sources_src_figma_comment_decisions_2026_12_21_invite_os_share",
+      "sources_src_figma_design_guide_2026_12_21_nametag_chip_default",
+      "sources_src_privacy_policy_2026_10_19"
+    ],
+    "6": [
+      "concept_nickname_auto_generation",
+      "concept_nickname_scope_conflict",
       "concepts_account_nametag_chip",
       "concepts_infinite_parfait",
       "concepts_infinite_parfait_empty_topping_template",
@@ -167,128 +191,59 @@
       "concepts_infinite_parfait_metaphor_retention_rationale",
       "concepts_infinite_parfait_zigzag_layout",
       "entities_parfait_dessert_metaphor",
-      "sources_src_figma_annotation_group_list_g_001",
       "sources_src_figma_design_guide_2026_12_21_grouptag_chip",
-      "sources_src_g_001_empty_behavior_spec_v0_3",
-      "sources_src_g_001_policy_design",
-      "sources_src_g_001_policy_design_v0_2",
-      "sources_src_g_001_policy_design_v0_3",
-      "sources_src_g_001_policy_v0_4",
-      "sources_src_g_001_spacing_policy_v0_1",
-      "sources_src_g_001_spacing_policy_v0_2",
-      "sources_src_g_001_spacing_policy_v0_3",
-      "sources_src_g_001_topping_policy_v0_1",
-      "sources_src_g_001_topping_template_policy_v0_1",
-      "sources_src_g_001_topping_template_policy_v0_2",
-      "sources_src_s_002_nickname_generation_policy_v0_1",
-      "sources_src_s_101_nickname_color_rule_v0_3",
-      "sources_src_s_101_nickname_color_rule_v0_4",
-      "sources_src_s_101_timestamp_color_rule_v0_1",
-      "synthesis_spec_version_history_activity_sort",
-      "synthesis_spec_version_history_activity_sort_rationale",
-      "synthesis_spec_version_history_stale_references",
-      "synthesis_spec_version_history_two_series",
-      "synthesis_spec_version_history_zigzag_layout"
-    ],
-    "5": [
-      "concept_nickname_auto_generation",
-      "concept_nickname_scope_conflict",
-      "concepts_account_two_layer_nickname",
-      "sources_src_a_001_splash_policy_v0_1",
-      "sources_src_a_005_group_name_policy_v0_1",
-      "sources_src_common_loading_policy_v0_1",
-      "sources_src_g_001_empty_tooltip_policy_v0_1",
-      "sources_src_g_001_group_topping_template_policy_v0_1",
-      "sources_src_g_001_group_topping_template_policy_v0_2",
-      "sources_src_g_001_infinite_parfait_design",
+      "sources_src_figma_development",
       "sources_src_g_001_infinite_parfait_policy_design_v0_3",
-      "sources_src_s_002_app_nickname_generation_policy_v0_1",
-      "sources_src_s_002_app_nickname_policy_2026_09_20",
-      "sources_src_s_002_app_nickname_policy_v0_1",
-      "sources_src_s_002_app_nickname_policy_v0_2",
-      "sources_src_s_101_profile_image_grouptag_timestamp_color_v0_1",
-      "sources_src_s_101_profile_nickname_color_v0_4",
-      "sources_src_s_102_group_nickname_generation_policy_v0_1",
-      "sources_src_s_102_group_nickname_policy_2026_09_20",
-      "sources_src_s_102_nickname_policy_v0_1",
-      "sources_src_s_102_nickname_policy_v0_2",
-      "synthesis_spec_version_history_duplicate_series_rationale",
-      "synthesis_spec_version_history_splash_rationale"
-    ],
-    "6": [
-      "concepts_canvas_day_boundary_0300",
-      "concepts_product_origin_apartment_concept",
-      "sources_src_c_001_canvas_policy_v0_1",
-      "sources_src_c_001_canvas_policy_v0_2",
-      "sources_src_c_101_camera_policy_v0_1",
-      "sources_src_c_201_calendar_policy_v0_1",
-      "sources_src_gineungjeonguiseo_v2",
-      "sources_src_gineungjeonguiseo_v3",
-      "sources_src_gineungjeonguiseo_v4",
-      "sources_src_gineungjeonguiseo_v5",
-      "sources_src_gineungjeonguiseo_v6",
-      "sources_src_meeting_2026_05_16",
-      "sources_src_meeting_2026_05_28",
-      "sources_src_meeting_2026_06_04",
-      "sources_src_meeting_2026_06_11",
-      "sources_src_meeting_2026_06_18",
-      "sources_src_meeting_2026_07_09",
-      "synthesis_spec_version_history_declaration_table_lag",
-      "synthesis_spec_version_history_g_002",
-      "synthesis_spec_version_history_group_owner_removal",
-      "synthesis_spec_version_history_remarks_column_loss",
-      "synthesis_spec_version_history_vanishing_statements"
+      "sources_src_g_001_template_v0_2",
+      "sources_src_g_001_v0_3",
+      "sources_src_s_002_app_nickname_generation_policy_v0_1"
     ],
     "7": [
-      "concepts_canvas_ux_1",
-      "concepts_mvp_scope_limits_tutorial_removal",
-      "concepts_screen_id_scheme",
-      "concepts_screen_id_scheme_analytics_key_rationale",
-      "concepts_screen_id_scheme_suffix_ids",
-      "concepts_screen_id_scheme_ux_1_renumbering",
-      "concepts_topping_placement_pipeline",
-      "concepts_topping_placement_pipeline_c_103_error_removal",
-      "concepts_topping_placement_pipeline_c_104",
-      "concepts_topping_placement_pipeline_c_105_arrange",
-      "concepts_topping_placement_pipeline_cutout",
-      "concepts_topping_placement_pipeline_snap_guide",
-      "concepts_topping_placement_pipeline_ux_1_flow",
-      "sources_src_bl_1_text_upload_policy_v0_1",
-      "sources_src_figma_annotation_canvas_c_sy",
-      "sources_src_figma_comment_decisions_2026_12_21_c_105_merge",
-      "sources_src_gineungjeongeuiseo_v6",
-      "sources_src_topping_stacking_flow_2026_09_22",
-      "sources_src_v7",
-      "sources_src_v7_policy_absorption",
-      "sources_src_v7_push",
-      "synthesis_spec_version_history_c_301"
+      "concepts_canvas_day_boundary",
+      "concepts_canvas_day_boundary_rationale",
+      "concepts_canvas_empty_state",
+      "concepts_canvas_gallery_window",
+      "concepts_first_upload_problem",
+      "concepts_first_upload_problem_dummy_background",
+      "concepts_first_upload_problem_home_widget",
+      "concepts_first_upload_problem_push_avoidance",
+      "concepts_product_origin_apartment",
+      "concepts_push_notification_retention_rationale",
+      "sources_src_2026_06_04",
+      "sources_src_2026_10_06",
+      "sources_src_c_001_empty_spec_v0_1_dummy_animation",
+      "sources_src_c_001_empty_v0_1",
+      "sources_src_meeting_2026_11_17"
     ],
     "8": [
-      "concepts_canvas",
-      "concepts_canvas_lock_infeasible_rationale",
-      "concepts_canvas_own_topping_only_editing",
-      "concepts_text_topping",
-      "concepts_text_topping_500_char_limit",
-      "concepts_text_topping_no_edit_after_upload",
-      "concepts_text_topping_text_object_storage",
-      "sources_src_c_001_canvas_policy_v0_3",
-      "sources_src_c_201_calendar_behavior_v0_1",
-      "sources_src_figma_changes_2026_12_21_save_screen_split",
-      "sources_src_figma_comment_decisions_2026_12_21_no_share_success_toast",
-      "sources_src_figma_design_guide_2026_12_21_suit_typography"
-    ],
-    "9": [
-      "sources_src_meeting_2026_05_21_doc",
-      "sources_src_meeting_2026_05_23_doc",
-      "sources_src_meeting_2026_05_24_doc",
-      "sources_src_meeting_2026_05_28_doc",
-      "sources_src_meeting_2026_05_28_own_topping_only_edit",
-      "sources_src_meeting_2026_06_04_day_boundary_03",
-      "sources_src_meeting_2026_06_04_doc",
+      "sources_src_2026_09_29",
       "sources_src_meeting_2026_06_11_doc",
       "sources_src_meeting_2026_06_18_doc",
       "sources_src_meeting_2026_06_25_doc",
-      "sources_src_meeting_2026_07_09_doc"
+      "sources_src_meeting_2026_07_09_doc",
+      "sources_src_v2",
+      "sources_src_v3",
+      "sources_src_v4",
+      "sources_src_v5",
+      "sources_src_v6",
+      "sources_src_v7",
+      "sources_src_v7_policy_absorption",
+      "sources_src_v7_push",
+      "synthesis_spec_version_history",
+      "synthesis_spec_version_history_two_tracks"
+    ],
+    "9": [
+      "concepts_toast",
+      "concepts_toast_change_notice_conflict",
+      "concepts_toast_stacking",
+      "sources_src_c_103_image_rendering_policy_v0_1",
+      "sources_src_c_103_selected_nukki_policy_v0_1",
+      "sources_src_c_104_nukki_edit_policy_v0_1",
+      "sources_src_c_202_topping_editor_check_rule_v0_1",
+      "sources_src_figma_comment_decisions_2026_12_21_toast_y121",
+      "sources_src_s_101_profile_nickname_color_v0_2",
+      "sources_src_toast_common_policy",
+      "sources_src_toast_공통_정책_stack_order_rationale"
     ],
     "10": [
       "sources_src_meeting_2026_04_01_doc",
@@ -303,82 +258,106 @@
       "sources_src_meeting_2026_05_16_doc"
     ],
     "11": [
-      "sources_src_c_103_image_rendering_policy_v0_1",
-      "sources_src_c_103_selected_nukki_policy_v0_1",
-      "sources_src_c_104_nukki_edit_policy_v0_1",
-      "sources_src_c_106_topping_placement_policy_v0_1",
-      "synthesis_spec_version_history_min_48px_rationale"
+      "concepts_canvas_save_share",
+      "concepts_mvp_scope_limits_external_sharing",
+      "concepts_notice_board_new_chip",
+      "concepts_notice_board_no_push_rationale",
+      "sources_src_2026_11_03",
+      "sources_src_c_001_save_preview_v0_2",
+      "sources_src_figma_comment_2026_12_21"
     ],
     "12": [
+      "sources_src_meeting_2026_05_21_doc",
+      "sources_src_meeting_2026_05_23_doc",
+      "sources_src_meeting_2026_05_24_doc",
+      "sources_src_meeting_2026_05_28_doc",
+      "sources_src_meeting_2026_05_28_own_topping_only_edit",
+      "sources_src_meeting_2026_06_04_day_boundary_03",
+      "sources_src_meeting_2026_06_04_doc"
+    ],
+    "13": [
+      "sources_src_g_001_group_topping_template_policy_v0_1",
+      "sources_src_g_001_group_topping_template_policy_v0_2",
+      "sources_src_s_101_profile_image_grouptag_timestamp_color_v0_1"
+    ],
+    "14": [
       "sources_src_s_002_앱닉네임_정책_v0_1_app_nickname_v01",
       "sources_src_s_002_앱닉네임_정책_v0_1_validity_rules_14",
       "sources_src_s_102_닉네임_정책_v0_1_s102_nickname_v01"
     ],
-    "13": [
-      "sources_src_c_103_selected_cutout_policy_v0_1",
-      "synthesis_spec_version_history_safe_margin_rationale"
-    ],
-    "14": [
+    "15": [
       "sources_src_common_공통_로딩_정책_v0_1_common_loading_policy",
       "sources_src_common_공통_로딩_정책_v0_1_lottie_assets"
     ],
-    "15": [
+    "16": [
       "sources_src_push_inapp_control_policy_v0_3_s_105",
       "sources_src_push_policy_v0_4_p_06_bundle"
     ],
-    "16": [
+    "17": [
       "concept_dot_grid_background"
     ],
-    "17": [
+    "18": [
       "concept_unanonymize_retention"
     ],
-    "18": [
+    "19": [
       "sources_src_c001_canvas_policy_v0_3"
     ],
-    "19": [
-      "sources_src_common_service_rules"
-    ],
     "20": [
-      "sources_src_figma_changes_2026_12_21_a_001_update"
+      "sources_src_c_001_empty_spec_v0_1_empty_definition"
     ],
     "21": [
-      "sources_src_figma_changes_2026_12_21_completion_toasts"
+      "sources_src_common_service_rules"
     ],
     "22": [
-      "sources_src_g001_policy_v0_4"
+      "sources_src_figma_changes_2026_12_21_a_001_update"
     ],
     "23": [
-      "sources_src_g_001_infinite_parfait_design_v0_2"
+      "sources_src_figma_changes_2026_12_21_completion_toasts"
     ],
     "24": [
-      "sources_src_push_policy_v0_1_doc"
+      "sources_src_g001_policy_v0_4"
     ],
     "25": [
-      "sources_src_push_policy_v0_4_suppression_rule_removed"
+      "sources_src_g_001_infinite_parfait_design"
     ],
     "26": [
-      "sources_src_s_101_profile_nickname_color_v0_1"
+      "sources_src_g_001_infinite_parfait_design_v0_2"
     ],
     "27": [
+      "sources_src_patch_note_versioning_guide_2026_10_29"
+    ],
+    "28": [
+      "sources_src_push_policy_v0_1_doc"
+    ],
+    "29": [
+      "sources_src_push_policy_v0_4_suppression_rule_removed"
+    ],
+    "30": [
+      "sources_src_s_101_profile_nickname_color_v0_1"
+    ],
+    "31": [
       "sources_src_s_101_profile_nickname_color_v0_3"
+    ],
+    "32": [
+      "sources_src_s_101_profile_nickname_color_v0_4"
     ]
   },
   "cohesion": {
-    "0": 0.07317073170731707,
-    "1": 0.09268292682926829,
-    "2": 0.06984126984126984,
-    "3": 0.14919354838709678,
-    "4": 0.0812807881773399,
-    "5": 0.11857707509881422,
-    "6": 0.12554112554112554,
-    "7": 0.12121212121212122,
-    "8": 0.16666666666666666,
-    "9": 0.2,
+    "0": 0.07226890756302522,
+    "1": 0.11363636363636363,
+    "2": 0.0946969696969697,
+    "3": 0.07816091954022988,
+    "4": 0.14285714285714285,
+    "5": 0.13970588235294118,
+    "6": 0.14285714285714285,
+    "7": 0.14285714285714285,
+    "8": 0.2,
+    "9": 0.23636363636363636,
     "10": 0.2,
-    "11": 0.5,
-    "12": 0.6666666666666666,
-    "13": 1.0,
-    "14": 1.0,
+    "11": 0.2857142857142857,
+    "12": 0.2857142857142857,
+    "13": 0.6666666666666666,
+    "14": 0.6666666666666666,
     "15": 1.0,
     "16": 1.0,
     "17": 1.0,
@@ -391,37 +370,37 @@
     "24": 1.0,
     "25": 1.0,
     "26": 1.0,
-    "27": 1.0
+    "27": 1.0,
+    "28": 1.0,
+    "29": 1.0,
+    "30": 1.0,
+    "31": 1.0,
+    "32": 1.0
   },
   "gods": [
     {
+      "id": "concepts_canvas",
+      "label": "캔버스",
+      "degree": 23
+    },
+    {
+      "id": "entities_parfait",
+      "label": "parfait (제품)",
+      "degree": 20
+    },
+    {
       "id": "synthesis_spec_version_history",
       "label": "기능정의서 판본 이력",
-      "degree": 41
+      "degree": 18
     },
     {
       "id": "index",
       "label": "페이지 카탈로그",
-      "degree": 22
-    },
-    {
-      "id": "concepts_canvas",
-      "label": "캔버스",
-      "degree": 19
-    },
-    {
-      "id": "concepts_infinite_parfait",
-      "label": "무한 파르페",
-      "degree": 18
-    },
-    {
-      "id": "entities_parfait",
-      "label": "parfait",
-      "degree": 18
+      "degree": 16
     },
     {
       "id": "overview",
-      "label": "개요",
+      "label": "위키 개요",
       "degree": 16
     },
     {
@@ -430,66 +409,27 @@
       "degree": 15
     },
     {
-      "id": "concepts_screen_id_scheme",
-      "label": "화면 ID 체계",
-      "degree": 14
+      "id": "sources_src_v8",
+      "label": "기능정의서 v8 (2026-12-21)",
+      "degree": 15
     },
     {
-      "id": "sources_src_app_release_behavior_v1_4_1",
-      "label": "앱 출시 동작 v1.4.1",
-      "degree": 14
+      "id": "concepts_infinite_parfait",
+      "label": "무한 파르페",
+      "degree": 13
     },
     {
       "id": "concepts_group",
       "label": "그룹",
       "degree": 13
+    },
+    {
+      "id": "sources_src_v1_4_1",
+      "label": "Android 앱 출시 동작 v1.4.1",
+      "degree": 13
     }
   ],
   "surprises": [
-    {
-      "source": "C-202 토핑 편집자 확인 규칙 v0.1",
-      "target": "Toast 공통 정책",
-      "source_files": [
-        "synthesis/spec-version-history.md",
-        "sources/src-Toast-공통-정책.md"
-      ],
-      "confidence": "INFERRED",
-      "relation": "semantically_similar_to",
-      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; semantically similar concepts with no structural link; peripheral node `C-202 토핑 편집자 확인 규칙 v0.1` unexpectedly reaches hub `Toast 공통 정책`"
-    },
-    {
-      "source": "C-103-Error 폐지, C-104 직행",
-      "target": "기능정의서_MVP v7 (2026-09-21)",
-      "source_files": [
-        "concepts/topping-placement-pipeline.md",
-        "sources/src-기능정의서-v7.md"
-      ],
-      "confidence": "AMBIGUOUS",
-      "relation": "conceptually_related_to",
-      "why": "ambiguous connection - not explicitly stated in source; connects across different repos/directories; peripheral node `C-103-Error 폐지, C-104 직행` unexpectedly reaches hub `기능정의서_MVP v7 (2026-09-21)`"
-    },
-    {
-      "source": "무한 파르페 정책 설계 v0.3 (G-001)",
-      "target": "무한 파르페",
-      "source_files": [
-        "sources/src-G-001-무한파르페-정책설계-v0.3.md",
-        "concepts/infinite-parfait.md"
-      ],
-      "confidence": "EXTRACTED",
-      "relation": "references",
-      "why": "connects across different repos/directories; bridges separate communities; peripheral node `무한 파르페 정책 설계 v0.3 (G-001)` unexpectedly reaches hub `무한 파르페`"
-    },
-    {
-      "source": "S-002 앱닉네임 정책 v0.2",
-      "target": "앱 닉네임 생성 정책 v0.1 (S-002)",
-      "source_files": [
-        "synthesis/spec-version-history.md",
-        "sources/src-S-002-앱-닉네임-생성-정책-v0.1.md"
-      ],
-      "confidence": "AMBIGUOUS",
-      "relation": "references",
-      "why": "ambiguous connection - not explicitly stated in source; connects across different repos/directories"
-    },
     {
       "source": "Figma 주석 — 앱 사이드 메뉴 (S-00n)",
       "target": "화면 ID 체계",
@@ -500,6 +440,50 @@
       "confidence": "EXTRACTED",
       "relation": "references",
       "why": "connects across different repos/directories; bridges separate communities; peripheral node `Figma 주석 — 앱 사이드 메뉴 (S-00n)` unexpectedly reaches hub `화면 ID 체계`"
+    },
+    {
+      "source": "사진 삭제 플로우 v0.1 (C-105-Arrange)",
+      "target": "토핑 배치 파이프라인",
+      "source_files": [
+        "sources/src-사진-삭제-플로우-v0.1.md",
+        "concepts/topping-placement-pipeline.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories; bridges separate communities; peripheral node `사진 삭제 플로우 v0.1 (C-105-Arrange)` unexpectedly reaches hub `토핑 배치 파이프라인`"
+    },
+    {
+      "source": "Pre-Kickoff 회의록 (2026-04-01)",
+      "target": "parfait (제품)",
+      "source_files": [
+        "sources/src-회의록-2026-04-01-Pre-Kickoff.md",
+        "entities/parfait.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories; bridges separate communities; peripheral node `Pre-Kickoff 회의록 (2026-04-01)` unexpectedly reaches hub `parfait (제품)`"
+    },
+    {
+      "source": "초대 코드 복사 폐지, OS 공유로 대체",
+      "target": "그룹",
+      "source_files": [
+        "sources/src-figma-코멘트-결정-2026-12-21.md",
+        "concepts/group.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "conceptually_related_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; peripheral node `초대 코드 복사 폐지, OS 공유로 대체` unexpectedly reaches hub `그룹`"
+    },
+    {
+      "source": "기능정의서_MVP v7 (2026-09-21)",
+      "target": "C-001 저장 미리보기 정책 v0.2",
+      "source_files": [
+        "sources/src-기능정의서-v7.md",
+        "index.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "shares_data_with",
+      "why": "connects across different repos/directories; bridges separate communities; peripheral node `C-001 저장 미리보기 정책 v0.2` unexpectedly reaches hub `기능정의서_MVP v7 (2026-09-21)`"
     }
   ],
   "questions": [
@@ -510,33 +494,33 @@
     },
     {
       "type": "ambiguous_edge",
-      "question": "What is the exact relationship between `앱 닉네임 생성 정책 v0.1 (S-002)` and `S-002 앱닉네임 정책 v0.2`?",
-      "why": "Edge tagged AMBIGUOUS (relation: references) - confidence is low."
-    },
-    {
-      "type": "ambiguous_edge",
-      "question": "What is the exact relationship between `기능정의서_MVP v7 (2026-09-21)` and `C-103-Error 폐지, C-104 직행`?",
+      "question": "What is the exact relationship between `푸시 지양 방침` and `활동 알림은 리텐션 엔진`?",
       "why": "Edge tagged AMBIGUOUS (relation: conceptually_related_to) - confidence is low."
     },
     {
       "type": "ambiguous_edge",
-      "question": "What is the exact relationship between `푸시 지양 방침` and `활동 알림은 리텐션 엔진`?",
+      "question": "What is the exact relationship between `사진 편집 플로우 v0.1` and `C-202 토핑 편집자 확인 규칙 v0.1`?",
+      "why": "Edge tagged AMBIGUOUS (relation: conceptually_related_to) - confidence is low."
+    },
+    {
+      "type": "ambiguous_edge",
+      "question": "What is the exact relationship between `Toast 공통 정책` and `회의록 2026-07-16 (1차 UT)`?",
+      "why": "Edge tagged AMBIGUOUS (relation: conceptually_related_to) - confidence is low."
+    },
+    {
+      "type": "ambiguous_edge",
+      "question": "What is the exact relationship between `G-001 무한파르페 정책설계 v0.3` and `G-001 그룹 토핑 템플릿 정책 v0.2`?",
+      "why": "Edge tagged AMBIGUOUS (relation: conceptually_related_to) - confidence is low."
+    },
+    {
+      "type": "ambiguous_edge",
+      "question": "What is the exact relationship between `회의록 2026-07-16 (1차 UT)` and `실시간 동기화 + 10초 폴링`?",
       "why": "Edge tagged AMBIGUOUS (relation: conceptually_related_to) - confidence is low."
     },
     {
       "type": "ambiguous_edge",
       "question": "What is the exact relationship between `혼자 공간 (1인 캔버스)` and `싱글 플레이어 모드`?",
       "why": "Edge tagged AMBIGUOUS (relation: semantically_similar_to) - confidence is low."
-    },
-    {
-      "type": "bridge_node",
-      "question": "Why does `기능정의서 판본 이력` connect `기능정의서 판본 이력` to `Toast 공통 정책`, `10/6 전체회의 — 첫 업로드 부재·텍스트 저장`, `페이지 카탈로그`, `무한 파르페`, `앱 닉네임 생성 정책 v0.1 (S-002)`, `기능정의서 v6 (2026-07-23)`, `화면 ID 체계`, `캔버스`, `6/11 전체회의 — 용어 통일·나가기·탈퇴`, `이미지 렌더링 정책 v0.1 (공용)`?",
-      "why": "High betweenness centrality (0.429) - this node is a cross-community bridge."
-    },
-    {
-      "type": "bridge_node",
-      "question": "Why does `Toast 공통 정책` connect `Toast 공통 정책` to `기능정의서 판본 이력`, `이미지 렌더링 정책 v0.1 (공용)`?",
-      "why": "High betweenness centrality (0.201) - this node is a cross-community bridge."
     }
   ]
 }
