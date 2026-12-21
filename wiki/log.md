@@ -1707,3 +1707,20 @@ append-only다. 앞 항목을 고치지 않는다.
 - 미결: 1건 해소(참조 셀 대소문자), 2건 갱신 → **미해결 116건, 해소 61건**
 - 하류 반영: `parfait`, `canvas`, `topping-placement-pipeline`, `group`, `mvp-scope-limits`,
   `screen-id-scheme`, `spec-version-history`, `overview`, `index`
+
+## [2026-12-21] ingest | 11월 회의록 2건, 공개 약관 3건, 패치노트 가이드
+
+- 원본: 11-17·11-24 회의록과 `패치노트 작성 및 버전업 가이드`(Notion), 이용약관·개인정보처리방침·아동
+  안전 표준(공개 Google Sites). 11-13 수집 뒤 노션을 다시 보지 않아 빠져 있던 것이다
+- **`conventions.md` §10과 맞지 않는 추가다.** 앞선 건과 같이 사용자 지시에 따랐다
+- **정정**: 같은 날 넣은 `기능정의서-v8`과 `앱-출시-동작-v1.4.1`이 혼자 공간의 기획 근거가 없다고
+  적었으나 11-24 회의에 있었다. 두 원본의 해당 줄과 하류를 고쳤다. 위키가 쓴 정리본이라 원본을 직접
+  고치고 고친 자리에 정정을 남겼다
+- 민감 데이터: 팀원 이름, 담당자 이름, 문의 메일, 팀원 이름이 섞인 팀 이름을 지웠다. 두 회의록의 여행
+  준비 절은 옮기지 않았다
+- 노션 `기획문서 및 정책` 허브의 9건은 11-13 수집본과 같다. 고객지원 FAQ의 접힌 답변과 `제품 문서`,
+  `보관함`은 보지 않았다
+- 미결: 2건 해소, 4건 추가, 5건 갱신 → **미해결 118건, 해소 63건**
+- 하류 반영: `account`, `group`, `canvas`, `push-notification`, `notice-board`, `mvp-scope-limits`,
+  `product-origin`, `target-users`, `first-upload-problem`, `parfait`, `spec-version-history`,
+  `overview`, `index`
