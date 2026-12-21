@@ -1692,3 +1692,18 @@ append-only다. 앞 항목을 고치지 않는다.
   `infinite-parfait`, `notice-board`, `screen-id-scheme`, `mvp-scope-limits`,
   `first-upload-problem`, `product-origin`, `parfait`, `spec-version-history`, `overview`, `index`
 - **iOS는 확인하지 않았다.** 플랫폼마다 다를 수 있는 항목은 Android로 한정해 적었다
+
+## [2026-12-21] ingest | 기능정의서 v8 정리본
+
+- 원본: `기능정의서-v8.md`. **팀이 배포한 표가 아니다.** v7이 낡았다는 사용자 판단에 따라 v7의 표에
+  그 뒤의 정책서, 회의록, Figma, Android 1.4.1의 동작을 겹쳐 새로 썼다. 새 결정은 넣지 않았고
+  팀 검토 전이다
+- **`conventions.md` §10의 "추가는 Deep Research 산출물에 한한다"와 맞지 않는다.** 사용자 지시에 따른
+  추가다. 위키가 만든 정리본을 raw에 둔 첫 사례이므로, 표와 근거 문서가 어긋나면 근거 문서를
+  따른다고 소스 페이지에 못박았다
+- 화면 54건 → 71건. v7의 행은 지우지 않고 흐름에서 빠진 10건과 삭제 1건을 상태로 표시했다
+- 출처가 갈리는 22건은 고르지 않고 `미정`으로 뒀다. iOS는 확인하지 않았다
+- 판본 관계: `기능정의서 v7` → `v8` 대체
+- 미결: 1건 해소(참조 셀 대소문자), 2건 갱신 → **미해결 116건, 해소 61건**
+- 하류 반영: `parfait`, `canvas`, `topping-placement-pipeline`, `group`, `mvp-scope-limits`,
+  `screen-id-scheme`, `spec-version-history`, `overview`, `index`

@@ -5,14 +5,14 @@
     "semantic_hash": "1ff396ffa713f09cc939f940ae2a0432"
   },
   "concepts/canvas.md": {
-    "mtime": 1797816957.50503,
-    "ast_hash": "541d766a7ad5335e79cfe79a3c536745",
-    "semantic_hash": "541d766a7ad5335e79cfe79a3c536745"
+    "mtime": 1797818420.972445,
+    "ast_hash": "acfdebd252aab9d8b0cc970cc2a9e3c5",
+    "semantic_hash": "acfdebd252aab9d8b0cc970cc2a9e3c5"
   },
   "concepts/group.md": {
-    "mtime": 1797816918.1525066,
-    "ast_hash": "2741280522997f2f9baeee94180ab31f",
-    "semantic_hash": "2741280522997f2f9baeee94180ab31f"
+    "mtime": 1797818420.9731903,
+    "ast_hash": "854c099fb443da3549eaf43dc14b401b",
+    "semantic_hash": "854c099fb443da3549eaf43dc14b401b"
   },
   "concepts/infinite-parfait.md": {
     "mtime": 1797816918.1556427,
@@ -20,14 +20,14 @@
     "semantic_hash": "8286dad110334aff1cb3912c339c0cae"
   },
   "concepts/mvp-scope-limits.md": {
-    "mtime": 1797816957.507764,
-    "ast_hash": "31b941b302e995de01703953e23dda62",
-    "semantic_hash": "31b941b302e995de01703953e23dda62"
+    "mtime": 1797818420.9737897,
+    "ast_hash": "6623d5a2cca70d1fa6d609cf2564e07e",
+    "semantic_hash": "6623d5a2cca70d1fa6d609cf2564e07e"
   },
   "concepts/screen-id-scheme.md": {
-    "mtime": 1797816957.5056748,
-    "ast_hash": "25c65ab6444e286eb73241b4931f692b",
-    "semantic_hash": "25c65ab6444e286eb73241b4931f692b"
+    "mtime": 1797818420.9710839,
+    "ast_hash": "202318f7ac6b0a203a48af4b790a7bb0",
+    "semantic_hash": "202318f7ac6b0a203a48af4b790a7bb0"
   },
   "concepts/toast.md": {
     "mtime": 1797816918.1515505,
@@ -35,24 +35,24 @@
     "semantic_hash": "cff626d1b58127ab3c002b16d98fbe17"
   },
   "concepts/topping-placement-pipeline.md": {
-    "mtime": 1797816957.5039206,
-    "ast_hash": "5e78e91741310431ef5f0a56f243b886",
-    "semantic_hash": "5e78e91741310431ef5f0a56f243b886"
+    "mtime": 1797818420.9716299,
+    "ast_hash": "9b2fdb476e3770be095c2d7d61f05f56",
+    "semantic_hash": "9b2fdb476e3770be095c2d7d61f05f56"
   },
   "entities/parfait.md": {
-    "mtime": 1797816957.5082753,
-    "ast_hash": "1534a60f33abf5ce24d0dc460a42eef1",
-    "semantic_hash": "1534a60f33abf5ce24d0dc460a42eef1"
+    "mtime": 1797818420.9743154,
+    "ast_hash": "317103a45b64cc0173e4074eec3e8b90",
+    "semantic_hash": "317103a45b64cc0173e4074eec3e8b90"
   },
   "index.md": {
-    "mtime": 1797817019.190894,
-    "ast_hash": "27adacfe25f525622965cd4ca7304a50",
-    "semantic_hash": "27adacfe25f525622965cd4ca7304a50"
+    "mtime": 1797818440.2906256,
+    "ast_hash": "6f23a09431c85e8ba9cc84fc833bc33c",
+    "semantic_hash": "6f23a09431c85e8ba9cc84fc833bc33c"
   },
   "overview.md": {
-    "mtime": 1797817019.1902056,
-    "ast_hash": "1453a3e7a9d16a2bde4488b488e9bb46",
-    "semantic_hash": "1453a3e7a9d16a2bde4488b488e9bb46"
+    "mtime": 1797818440.289638,
+    "ast_hash": "b00c0a76b840cce92d83d8109b188ee6",
+    "semantic_hash": "b00c0a76b840cce92d83d8109b188ee6"
   },
   "purpose.md": {
     "mtime": 1789617687.2731147,
@@ -255,9 +255,9 @@
     "semantic_hash": "db9395439acdd4375d22a53575b3abeb"
   },
   "synthesis/spec-version-history.md": {
-    "mtime": 1797816957.5093646,
-    "ast_hash": "0d509bc65fd6e818e6266fe04d7e4e5a",
-    "semantic_hash": "0d509bc65fd6e818e6266fe04d7e4e5a"
+    "mtime": 1797818420.9754856,
+    "ast_hash": "2760662838084bf62f64fb8830195c6a",
+    "semantic_hash": "2760662838084bf62f64fb8830195c6a"
   },
   "concepts/push-notification.md": {
     "mtime": 1794554158.2473178,
@@ -265,9 +265,9 @@
     "semantic_hash": "0c019bc73a9afe49ff328d81e8efaccf"
   },
   "sources/src-\uae30\ub2a5\uc815\uc758\uc11c-v7.md": {
-    "mtime": 1789981077.610426,
-    "ast_hash": "d33bcef8c8772dc3f14aa5a4e8ddf7cb",
-    "semantic_hash": "d33bcef8c8772dc3f14aa5a4e8ddf7cb"
+    "mtime": 1797818440.288674,
+    "ast_hash": "22d2d2f70374ee532aac4c22c630fa2b",
+    "semantic_hash": "22d2d2f70374ee532aac4c22c630fa2b"
   },
   "concepts/first-upload-problem.md": {
     "mtime": 1797816957.5062165,
@@ -613,5 +613,10 @@
     "mtime": 1797816831.6583495,
     "ast_hash": "44dce8df238c546ef978d8a7be57063a",
     "semantic_hash": "44dce8df238c546ef978d8a7be57063a"
+  },
+  "sources/src-\uae30\ub2a5\uc815\uc758\uc11c-v8.md": {
+    "mtime": 1797818420.9316483,
+    "ast_hash": "8cdfe027711fdd52a1a46678a2d00d6c",
+    "semantic_hash": "8cdfe027711fdd52a1a46678a2d00d6c"
   }
 }
